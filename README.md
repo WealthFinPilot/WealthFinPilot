@@ -20,7 +20,7 @@
 <br/>
 
 <a href="https://sebastienoger.ca/">
-  <img src="./Vignette/apropos-fr-2026-11-14.gif" alt="Portfolio animé : sphère de réseau, accès aux sections Data, Solutions métier et À propos, puis parcours de Cnam Paris à CMTB, ISO/IEC 17025, certifications et projets" width="100%"/>
+  <img src="./Vignette/canvas-en-2026-10-17.gif" alt="Plan de travail animé du portfolio : parcours SGS Canada puis CMTB, et six projets personnels de 2024 à 2026" width="100%"/>
 </a>
 
 **[→ Explorer le portfolio interactif](https://sebastienoger.ca/)**
