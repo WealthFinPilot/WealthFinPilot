@@ -15,7 +15,7 @@
 🌐 [Portfolio](https://sebastienoger.ca/) &nbsp;·&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="" height="14"/> [LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-oger-49009382) &nbsp;·&nbsp;
 ✉️ [Me contacter](https://sebastienoger.ca/contact) &nbsp;·&nbsp;
-📄 [Obtenir un CV](https://sebastienoger.ca/cv)
+📄 [Obtenir un CV](https://github.com/WealthFinPilot/Sebastien/blob/main/Certificats/Sebastien-Oger_CV_Analyste-BI-automatisation_web.pdf)
 
 <br/>
 
